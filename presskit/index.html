@@ -116,66 +116,72 @@
     .newrel{display:block;border-radius:14px;line-height:1.4}
     .newrel b{display:inline}
   }
+  .lang{position:fixed;top:10px;right:10px;z-index:20;display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(0,0,0,.6);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.15)}
+  .lang button{border:0;background:transparent;color:rgba(255,255,255,.7);font:600 11px/1 inherit;font-family:inherit;letter-spacing:.06em;padding:6px 7px;border-radius:999px;cursor:pointer}
+  .lang button:hover{color:#fff}
+  .lang button[aria-pressed="true"]{background:var(--red);color:#fff}
+  @media (max-width:600px){.hero{padding-top:62px}}
 </style>
 </head>
 <body>
+<nav class="lang" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="de">DE</button><button type="button" data-l="es">ES</button><button type="button" data-l="pt">PT</button><button type="button" data-l="fr">FR</button><button type="button" data-l="it">IT</button></nav>
 
 <header class="hero">
   <div class="wrap herogrid">
    <div class="herotext">
-    <div class="kicker">Press Kit 2026 · DJ &amp; Producer · Berlin</div>
+    <div class="kicker"><span data-t="kicker">Press Kit 2026 · DJ &amp; Producer · Berlin</span></div>
     <h1>HUGOBASS303</h1>
     <div class="tag">Peak-time Trance &amp; Bounce Energy</div>
     <div class="sub">Trance · Bounce · Hard Bounce · Hard House · 145–175 BPM</div>
 
     <a class="newrel" href="https://open.spotify.com/album/1dJykwNwiHlcJ4wJD76mnO" target="_blank" rel="noopener"
-       style="text-decoration:none;color:#fff">New release <b>ESTA GATA</b> <span>· out now on Hive Society ↗</span></a>
+       style="text-decoration:none;color:#fff"><span data-t="newrel">New release</span> <b>ESTA GATA</b> <span data-t="outnow">· out now on Hive Society ↗</span></a>
 
     <div class="avail">
-      <b>Currently in South America until 10 Feb 2027.</b><br>
-      Based in Fortaleza, Brazil — no international flight needed, regional travel only.
-      Back in Europe from 11 Feb 2027.
+      <b data-t="av1">Currently in South America until 10 Feb 2027.</b><br>
+      <span data-t="av2">Based in Fortaleza, Brazil — no international flight needed, regional travel only. Back in Europe from 11 Feb 2027.</span>
     </div>
 
     <div class="btns">
-      <a class="btn primary" href="https://youtu.be/JYqqrgNAOmI" target="_blank" rel="noopener">▶ Featured set</a>
-      <a class="btn" href="#booking">Booking request</a>
-      <a class="btn" href="https://www.dropbox.com/scl/fi/17aqqdtbbu7zw40kvkc09/HugoBass303_Presskit_2026_EN.pdf?rlkey=flwgxfozbavwmatxjd3dwlnda&amp;dl=1">Press kit PDF ↓</a>
+      <a class="btn primary" href="https://youtu.be/JYqqrgNAOmI" target="_blank" rel="noopener"><span data-t="featured">▶ Featured set</span></a>
+      <a class="btn" href="#booking" data-t="bookreq">Booking request</a>
+      <a class="btn" id="pdfbtn" href="https://www.dropbox.com/scl/fi/17aqqdtbbu7zw40kvkc09/HugoBass303_Presskit_2026_EN.pdf?rlkey=flwgxfozbavwmatxjd3dwlnda&amp;dl=1" data-t="pdfbtn">Press kit PDF ↓</a>
     </div>
     <div class="sub" style="margin-top:14px">
-      Also in
+      <span data-t="alsoin">PDF also in</span>
       <a href="https://www.dropbox.com/scl/fi/obi6r8san7x1rs8goyzxf/HugoBass303_Presskit_2026_DE.pdf?rlkey=sf14rhx9rtd0l59awxqyydm48&amp;dl=1">Deutsch</a> ·
       <a href="https://www.dropbox.com/scl/fi/s5vyyazaigvb6j4ju9syn/HugoBass303_Presskit_2026_PT.pdf?rlkey=s9r2jh0a7f1ym0xc6lj3h45uh&amp;dl=1">Português</a> ·
       <a href="https://www.dropbox.com/scl/fi/1ppmvh4rffarv5duudfm3/HugoBass303_Presskit_2026_ES.pdf?rlkey=kpbao2x552pdry3h4usjojb65&amp;dl=1">Español</a> ·
-      <a href="https://www.dropbox.com/scl/fi/ipulztx5fngmzwa9nfkn7/HugoBass303_Presskit_2026_FR.pdf?rlkey=qxh2mlzegwoz1t36dkwwacgmw&amp;dl=1">Français</a>
+      <a href="https://www.dropbox.com/scl/fi/ipulztx5fngmzwa9nfkn7/HugoBass303_Presskit_2026_FR.pdf?rlkey=qxh2mlzegwoz1t36dkwwacgmw&amp;dl=1">Français</a> ·
+      <a href="https://www.dropbox.com/scl/fi/17aqqdtbbu7zw40kvkc09/HugoBass303_Presskit_2026_EN.pdf?rlkey=flwgxfozbavwmatxjd3dwlnda&amp;dl=1">English</a>
     </div>
    </div>
-   <div class="heroimg"><img src="/photo.webp" alt="HUGOBASS303, DJ and producer from Berlin"></div>
+   <div class="heroimg"><img src="/photo.webp" alt="HUGOBASS303"></div>
   </div>
 </header>
 
 <section>
   <div class="wrap">
-    <div class="h">At a glance</div>
-    <h2>Everything a booker needs, in about a minute.</h2>
-    <p class="lede">All details below are confirmed and current.</p>
+    <div class="h"><span data-t="h_glance">At a glance</span></div>
+    <h2><span data-t="h2_glance">Everything a booker needs, in about a minute.</span></h2>
+    <p class="lede"><span data-t="lede_glance">All details below are confirmed and current.</span></p>
 
     <div class="grid">
-      <div class="cell"><div class="k">Solo project since</div><div class="v">Late 2024</div></div>
-      <div class="cell"><div class="k">Base</div><div class="v">Berlin, Germany</div></div>
+      <div class="cell"><div class="k"><span data-t="k_solo">Solo project since</span></div><div class="v"><span data-t="v_solo">Late 2024</span></div></div>
+      <div class="cell"><div class="k"><span data-t="k_base">Base</span></div><div class="v"><span data-t="v_base">Berlin, Germany</span></div></div>
       <div class="cell"><div class="k">Sound</div><div class="v">Trance, Bounce, Hard Bounce, Hard House</div></div>
-      <div class="cell"><div class="k">Tempo</div><div class="v">145–175 BPM, mostly 155–165</div></div>
-      <div class="cell"><div class="k">Set lengths</div><div class="v">1–3 hours, opening to peak time</div></div>
-      <div class="cell"><div class="k">Formats</div><div class="v">Club, Open Air, Festival, B2B</div></div>
-      <div class="cell"><div class="k">MC (optional)</div><div class="v">MC on the mic in German, bookable as hybrid or live set</div></div>
+      <div class="cell"><div class="k">Tempo</div><div class="v"><span data-t="v_tempo">145–175 BPM, mostly 155–165</span></div></div>
+      <div class="cell"><div class="k"><span data-t="k_len">Set lengths</span></div><div class="v"><span data-t="v_len">1–3 hours, opening to peak time</span></div></div>
+      <div class="cell"><div class="k"><span data-t="k_formats">Formats</span></div><div class="v">Club, Open Air, Festival, B2B</div></div>
+      <div class="cell"><div class="k"><span data-t="k_mc">MC (optional)</span></div><div class="v"><span data-t="v_mc">MC on the mic in German, bookable as hybrid or live set</span></div></div>
       <div class="cell"><div class="k">Labels</div><div class="v">Hive Society, Polyamor, Sachsentrance, Tipsy Dreamer</div></div>
     </div>
 
     <div class="stats">
-      <div class="stat"><div class="n">68,800</div><div class="l">Monthly listeners</div></div>
-      <div class="stat"><div class="n">300,000+</div><div class="l">Total streams</div></div>
-      <div class="stat"><div class="n">13,000+</div><div class="l">Instagram followers</div></div>
-      <div class="stat"><div class="n">10,000+</div><div class="l">SoundCloud followers</div></div>
+      <div class="stat"><div class="n">68,800</div><div class="l"><span data-t="l_ml">Monthly listeners</span></div></div>
+      <div class="stat"><div class="n" data-t="n1">300,000+</div><div class="l"><span data-t="l_ts">Total streams</span></div></div>
+      <div class="stat"><div class="n" data-t="n2">13,000+</div><div class="l"><span data-t="l_ig">Instagram followers</span></div></div>
+      <div class="stat"><div class="n" data-t="n3">10,000+</div><div class="l"><span data-t="l_sc">SoundCloud followers</span></div></div>
     </div>
   </div>
 </section>
@@ -183,59 +189,57 @@
 <section>
   <div class="wrap">
     <div class="h">Sets</div>
-    <h2>Listen &amp; watch</h2>
-    <p class="lede">Full sets, recorded live.</p>
+    <h2><span data-t="h2_sets">Listen &amp; watch</span></h2>
+    <p class="lede"><span data-t="lede_sets">Full sets, recorded live.</span></p>
 
     <div class="set">
-      <div class="meta">30 Aug 2025 · Cologne · 1 hour · 150,000+ views</div>
-      <h3>Live at Schrotty, Cologne</h3>
-      <p>Peak-time set at Schrotty in Cologne, moving between
-         trance breakdowns, hard bounce and my own edits.</p>
+      <div class="meta"><span data-t="meta1">30 Aug 2025 · Cologne · 1 hour · 150,000+ views</span></div>
+      <h3><span data-t="t1">Live at Schrotty, Cologne</span></h3>
+      <p data-t="p1">Peak-time set at Schrotty in Cologne, moving between trance breakdowns, hard bounce and my own edits.</p>
       <div class="tags">
-        <span class="tag-pill hot">Most watched</span>
+        <span class="tag-pill hot"><span data-t="hot">Most watched</span></span>
         <span class="tag-pill">Trance</span><span class="tag-pill">Bounce</span>
         <span class="tag-pill">Hard Dance</span><span class="tag-pill">Club</span><span class="tag-pill">Solo</span>
       </div>
-      <a class="btn primary" href="https://youtu.be/JYqqrgNAOmI" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+      <a class="btn primary" href="https://youtu.be/JYqqrgNAOmI" target="_blank" rel="noopener"><span data-t="watch">▶ Watch on YouTube</span></a>
     </div>
 
     <div class="set">
-      <div class="meta">16 Mar 2026 · Radio session · Full 33-track tracklist</div>
+      <div class="meta"><span data-t="meta2">16 Mar 2026 · Radio session · Full 33-track tracklist</span></div>
       <h3>LET HIM COOK Radio</h3>
-      <p>Guest session for LET HIM COOK radio. Bounce, hard trance and hard techno across 33 tracks,
-         full tracklist in the video description.</p>
+      <p data-t="p2">Guest session for LET HIM COOK radio. Bounce, hard trance and hard techno across 33 tracks, full tracklist in the video description.</p>
       <div class="tags">
         <span class="tag-pill">Bounce</span><span class="tag-pill">Hard Trance</span>
         <span class="tag-pill">Hard Techno</span><span class="tag-pill">Radio</span><span class="tag-pill">Solo</span>
       </div>
-      <a class="btn" href="https://youtu.be/Ir1u15xBMsI" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+      <a class="btn" href="https://youtu.be/Ir1u15xBMsI" target="_blank" rel="noopener"><span data-t="watch">▶ Watch on YouTube</span></a>
     </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <div class="h">Played at</div>
-    <h2>Stages</h2>
+    <div class="h"><span data-t="h_played">Played at</span></div>
+    <h2><span data-t="h2_played">Stages</span></h2>
     <div class="cols">
-      <div class="row"><div class="t">RAVE OUT 500</div><div class="d">International</div></div>
-      <div class="row"><div class="t">NEO BOUNCE</div><div class="d">Los Angeles, USA</div></div>
-      <div class="row"><div class="t">BLACKROOM</div><div class="d">Miami, USA</div></div>
-      <div class="row"><div class="t">Schrotty / Ehrenfeld XL</div><div class="d">Cologne</div></div>
-      <div class="row"><div class="t">Artheater</div><div class="d">Cologne</div></div>
+      <div class="row"><div class="t">RAVE OUT 500</div><div class="d"><span data-t="intl">International</span></div></div>
+      <div class="row"><div class="t">NEO BOUNCE</div><div class="d">Los Angeles, <span data-t="usa">USA</span></div></div>
+      <div class="row"><div class="t">BLACKROOM</div><div class="d">Miami, <span data-t="usa">USA</span></div></div>
+      <div class="row"><div class="t">Schrotty / Ehrenfeld XL</div><div class="d"><span data-t="c_k">Cologne</span></div></div>
+      <div class="row"><div class="t">Artheater</div><div class="d"><span data-t="c_k">Cologne</span></div></div>
       <div class="row"><div class="t">Rotunde</div><div class="d">Bochum · Polaar</div></div>
-      <div class="row"><div class="t">Rote Sonne</div><div class="d">Munich · slippy series</div></div>
-      <div class="row"><div class="t">Lokschuppen</div><div class="d">Berlin · Floorwärts, SIGNALS</div></div>
-      <div class="row"><div class="t">Kühlhaus</div><div class="d">Berlin</div></div>
-      <div class="row"><div class="t">ÆDEN</div><div class="d">Berlin · Hyperflow</div></div>
-      <div class="row"><div class="t">Goatball</div><div class="d">Berlin</div></div>
-      <div class="row"><div class="t">RAW Yard Opening</div><div class="d">Berlin · Klangknospe</div></div>
-      <div class="row"><div class="t">Südpol</div><div class="d">Hamburg · un.ceen</div></div>
-      <div class="row"><div class="t">Buback / 690</div><div class="d">Hamburg</div></div>
-      <div class="row"><div class="t">Let Him Cook Radio</div><div class="d">Radio session</div></div>
+      <div class="row"><div class="t">Rote Sonne</div><div class="d"><span data-t="c_m">Munich</span> · slippy series</div></div>
+      <div class="row"><div class="t">Lokschuppen</div><div class="d"><span data-t="c_b">Berlin</span> · Floorwärts, SIGNALS</div></div>
+      <div class="row"><div class="t">Kühlhaus</div><div class="d"><span data-t="c_b">Berlin</span></div></div>
+      <div class="row"><div class="t">ÆDEN</div><div class="d"><span data-t="c_b">Berlin</span> · Hyperflow</div></div>
+      <div class="row"><div class="t">Goatball</div><div class="d"><span data-t="c_b">Berlin</span></div></div>
+      <div class="row"><div class="t">RAW Yard Opening</div><div class="d"><span data-t="c_b">Berlin</span> · Klangknospe</div></div>
+      <div class="row"><div class="t">Südpol</div><div class="d"><span data-t="c_h">Hamburg</span> · un.ceen</div></div>
+      <div class="row"><div class="t">Buback / 690</div><div class="d"><span data-t="c_h">Hamburg</span></div></div>
+      <div class="row"><div class="t">Let Him Cook Radio</div><div class="d"><span data-t="radio">Radio session</span></div></div>
     </div>
     <p class="lede" style="margin:18px 0 0">
-      Also played for Candyflip · DUALISM · I Love Modus · KATHARSIS Underground Rave · Tattu Tatta Glub
+      <span data-t="also">Also played for</span> Candyflip · DUALISM · I Love Modus · KATHARSIS Underground Rave · Tattu Tatta Glub
     </p>
   </div>
 </section>
@@ -243,16 +247,16 @@
 <section>
   <div class="wrap">
     <div class="h">Releases</div>
-    <h2>Discography</h2>
+    <h2><span data-t="h2_rel">Discography</span></h2>
     <div class="cols">
       <a class="row" href="https://open.spotify.com/album/1dJykwNwiHlcJ4wJD76mnO" target="_blank" rel="noopener"
-         style="border-color:var(--red);text-decoration:none"><div class="t">ESTA GATA ↗</div><div class="d">Single · Hive Society · 27 Nov 2026</div></a>
-      <div class="row"><div class="t">AUTOPILOT</div><div class="d">with Suitside · 2026</div></div>
-      <div class="row"><div class="t">BOUNCE RYDERS</div><div class="d">with BabaBass3000 · 2026</div></div>
-      <div class="row"><div class="t">DACHSCHADEN</div><div class="d">with MIESS · 2026</div></div>
-      <div class="row"><div class="t">EVERYBODY</div><div class="d">with BabaBass3000 · Polyamor Records</div></div>
-      <div class="row"><div class="t">DANADA feat. MC Madan</div><div class="d">with SZG · Bounce Lab VA001 · 2025</div></div>
-      <div class="row"><div class="t">COÑO</div><div class="d">with SZG · 2025</div></div>
+         style="border-color:var(--red);text-decoration:none"><div class="t">ESTA GATA ↗</div><div class="d"><span data-t="single">Single · Hive Society · 27 Nov 2026</span></div></a>
+      <div class="row"><div class="t">AUTOPILOT</div><div class="d"><span data-t="with">with</span> Suitside · 2026</div></div>
+      <div class="row"><div class="t">BOUNCE RYDERS</div><div class="d"><span data-t="with">with</span> BabaBass3000 · 2026</div></div>
+      <div class="row"><div class="t">DACHSCHADEN</div><div class="d"><span data-t="with">with</span> MIESS · 2026</div></div>
+      <div class="row"><div class="t">EVERYBODY</div><div class="d"><span data-t="with">with</span> BabaBass3000 · Polyamor Records</div></div>
+      <div class="row"><div class="t">DANADA feat. MC Madan</div><div class="d"><span data-t="with">with</span> SZG · Bounce Lab VA001 · 2025</div></div>
+      <div class="row"><div class="t">COÑO</div><div class="d"><span data-t="with">with</span> SZG · 2025</div></div>
       <div class="row"><div class="t">MAJOR TOM Remix EP</div><div class="d">2025</div></div>
     </div>
   </div>
@@ -260,35 +264,30 @@
 
 <section class="bio">
   <div class="wrap">
-    <div class="h">Biography</div>
-    <h2>Peak-time trance &amp; bounce energy</h2>
-    <p>Berlin-based DJ and producer HugoBass303 launched his solo project in late 2024 and quickly
-       built international momentum within the trance and bounce scene. His productions merge
-       euphoric tension arcs, driving basslines and explosive peak-time drops. His own German and
-       English vocals give him a distinct, recognisable signature.</p>
-    <p>His DJ sets are built for festivals, mainstage environments and high-energy club nights.
-       Rooted in Trance, Bounce, Hard Bounce and Hard House, they balance emotional breakdowns with
-       relentless drive and explosive climaxes. Ideal for peak-time slots.</p>
+    <div class="h"><span data-t="h_bio">Biography</span></div>
+    <h2><span data-t="h2_bio">Peak-time trance &amp; bounce energy</span></h2>
+    <p data-t="bio1">Berlin-based DJ and producer HugoBass303 launched his solo project in late 2024 and quickly built international momentum within the trance and bounce scene. His productions merge euphoric tension arcs, driving basslines and explosive peak-time drops. His own German and English vocals give him a distinct, recognisable signature.</p>
+    <p data-t="bio2">His DJ sets are built for festivals, mainstage environments and high-energy club nights. Rooted in Trance, Bounce, Hard Bounce and Hard House, they balance emotional breakdowns with relentless drive and explosive climaxes. Ideal for peak-time slots.</p>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <div class="h">Technical rider</div>
-    <h2>Booth requirements</h2>
+    <div class="h"><span data-t="h_rider">Technical rider</span></div>
+    <h2><span data-t="h2_rider">Booth requirements</span></h2>
     <ul class="rider">
       <li>3× Pioneer CDJ-3000</li>
-      <li>Pioneer DJM-V10 or DJM-V9, or Allen &amp; Heath Xone:96</li>
-      <li>Professional club monitoring required</li>
+      <li><span data-t="rider2">Pioneer DJM-V10 or DJM-V9, or Allen &amp; Heath Xone:96</span></li>
+      <li><span data-t="rider3">Professional club monitoring required</span></li>
     </ul>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <div class="h">Press photos</div>
-    <h2>Photos</h2>
-    <p class="lede">Free to use for event promotion. Higher resolution on request by email.</p>
+    <div class="h"><span data-t="h_photos">Press photos</span></div>
+    <h2><span data-t="h2_photos">Photos</span></h2>
+    <p class="lede"><span data-t="lede_photos">Free to use for event promotion. Higher resolution on request by email.</span></p>
     <div class="photos">
       <figure>
         <img src="data:image/webp;base64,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" alt="HUGOBASS303, Berlin">
@@ -301,41 +300,41 @@
 <section id="booking">
   <div class="wrap">
     <div class="h">Booking</div>
-    <h2>Send a request in 30 seconds</h2>
-    <p class="lede">Fill in what you know. The request is written for you, ready to copy or send.</p>
+    <h2><span data-t="h2_book">Send a request in 30 seconds</span></h2>
+    <p class="lede"><span data-t="lede_book">Fill in what you know. The request is written for you, ready to copy or send.</span></p>
 
     <div class="form">
-      <div><label for="f-date">Date</label><input id="f-date" type="date"></div>
-      <div><label for="f-venue">Venue &amp; city</label><input id="f-venue" type="text" placeholder="Club, City"></div>
+      <div><label for="f-date" data-t="f_date">Date</label><input id="f-date" type="date"></div>
+      <div><label for="f-venue" data-t="f_venue">Venue &amp; city</label><input id="f-venue" type="text" placeholder="Club, City" data-tp="ph_venue"></div>
       <div><label for="f-slot">Slot</label>
         <select id="f-slot">
-          <option>Not sure yet</option><option>Opening</option><option>Warm-up</option>
+          <option value="Not sure yet" data-t="o_ns">Not sure yet</option><option>Opening</option><option>Warm-up</option>
           <option>Peak time</option><option>Closing</option>
         </select></div>
-      <div><label for="f-len">Set length</label>
+      <div><label for="f-len" data-t="f_len">Set length</label>
         <select id="f-len">
-          <option>Not sure yet</option><option>1 hour</option><option>1.5 hours</option>
-          <option>2 hours</option><option>3 hours</option>
+          <option value="Not sure yet" data-t="o_ns">Not sure yet</option><option value="1 hour" data-t="o_1h">1 hour</option><option value="1.5 hours" data-t="o_15h">1.5 hours</option>
+          <option value="2 hours" data-t="o_2h">2 hours</option><option value="3 hours" data-t="o_3h">3 hours</option>
         </select></div>
       <div><label for="f-format">Format</label>
-        <select id="f-format"><option>DJ set</option><option>B2B</option><option>Hybrid set with MC (optional)</option><option>Live set with MC (optional)</option></select></div>
-      <div><label for="f-name">Your name &amp; contact</label><input id="f-name" type="text" placeholder="Name, email or phone"></div>
+        <select id="f-format"><option value="DJ set" data-t="o_dj">DJ set</option><option>B2B</option><option value="Hybrid set with MC (optional)" data-t="o_hy">Hybrid set with MC (optional)</option><option value="Live set with MC (optional)" data-t="o_live">Live set with MC (optional)</option></select></div>
+      <div><label for="f-name" data-t="f_name">Your name &amp; contact</label><input id="f-name" type="text" placeholder="Name, email or phone" data-tp="ph_name"></div>
     </div>
 
-    <label for="f-out">Your request</label>
+    <label for="f-out" data-t="f_out">Your request</label>
     <textarea id="f-out" readonly></textarea>
 
     <div class="actions">
-      <button class="btn primary" type="button" id="copy">Copy request</button>
-      <a class="btn" id="mail" href="#">Open in mail app</a>
+      <button class="btn primary" type="button" id="copy" data-t="copy">Copy request</button>
+      <a class="btn" id="mail" href="#" data-t="mailapp">Open in mail app</a>
       <span class="note" id="status"></span>
     </div>
 
     <div class="contacts">
-      <a class="c" href="mailto:hugobass303@gmail.com"><div class="k">Booking email</div><div class="v">hugobass303@gmail.com</div></a>
+      <a class="c" href="mailto:hugobass303@gmail.com"><div class="k"><span data-t="k_mail">Booking email</span></div><div class="v">hugobass303@gmail.com</div></a>
       <a class="c" href="https://instagram.com/hugobass303" target="_blank" rel="noopener"><div class="k">Instagram</div><div class="v">@hugobass303</div></a>
       <a class="c" href="https://soundcloud.com/hugobass303" target="_blank" rel="noopener"><div class="k">SoundCloud</div><div class="v">soundcloud.com/hugobass303</div></a>
-      <a class="c" href="https://hugobass303.com" target="_blank" rel="noopener"><div class="k">Website</div><div class="v">hugobass303.com</div></a>
+      <a class="c" href="https://hugobass303.com" target="_blank" rel="noopener"><div class="k"><span data-t="k_web">Website</span></div><div class="v">hugobass303.com</div></a>
       <a class="c" href="https://open.spotify.com/artist/6XNqxmXgwyt8DMm3V5qJEe" target="_blank" rel="noopener"><div class="k">Spotify</div><div class="v">HugoBass303</div></a>
       <a class="c" href="https://www.youtube.com/@HugoBass303" target="_blank" rel="noopener"><div class="k">YouTube</div><div class="v">@HugoBass303</div></a>
       <a class="c" href="https://www.tiktok.com/@hugobass_303" target="_blank" rel="noopener"><div class="k">TikTok</div><div class="v">@hugobass_303</div></a>
@@ -408,6 +407,29 @@
   });
 
   build();
+})();
+</script>
+<script>
+(function(){
+  var T={"de":{"kicker":"Presskit 2026 · DJ &amp; Producer · Berlin","newrel":"Neuer Release","outnow":"· jetzt auf Hive Society ↗","av1":"Bis 10.02.2027 in Südamerika.","av2":"Basis Fortaleza, Brasilien – keine internationalen Flugkosten, nur Anreise in der Region. Ab 11.02.2027 wieder in Europa.","featured":"▶ Featured Set","bookreq":"Booking anfragen","pdfbtn":"Presskit PDF ↓","alsoin":"PDF auch auf","h_glance":"Auf einen Blick","h2_glance":"Alles, was ein Booker braucht – in einer Minute.","lede_glance":"Alle Angaben sind bestätigt und aktuell.","k_solo":"Soloprojekt seit","v_solo":"Ende 2024","k_base":"Basis","v_base":"Berlin, Deutschland","v_tempo":"145–175 BPM, meist 155–165","k_len":"Set-Längen","v_len":"1–3 Stunden, vom Opening bis Peak-Time","k_formats":"Formate","k_mc":"MC (optional)","v_mc":"MC am Mic auf Deutsch, dazubuchbar als Hybrid- oder Live-Set","n1":"300.000+","n2":"13.000+","n3":"10.000+","l_ml":"Monatliche Hörer","l_ts":"Streams gesamt","l_ig":"Instagram-Follower","l_sc":"SoundCloud-Follower","h2_sets":"Hören &amp; anschauen","lede_sets":"Komplette Sets, live aufgenommen.","meta1":"30.08.2025 · Köln · 1 Stunde · 150.000+ Aufrufe","t1":"Live im Schrotty, Köln","p1":"Peak-Time-Set im Schrotty in Köln, zwischen Trance-Breakdowns, Hard Bounce und eigenen Edits.","hot":"Meistgesehen","watch":"▶ Auf YouTube ansehen","meta2":"16.03.2026 · Radio-Session · komplette Tracklist mit 33 Tracks","p2":"Gast-Session für LET HIM COOK Radio. Bounce, Hard Trance und Hard Techno über 33 Tracks, komplette Tracklist in der Videobeschreibung.","h_played":"Gespielt bei","h2_played":"Bühnen","intl":"International","usa":"USA","c_k":"Köln","c_m":"München","c_b":"Berlin","c_h":"Hamburg","radio":"Radio-Session","also":"Außerdem gespielt für","h2_rel":"Diskografie","single":"Single · Hive Society · 27.11.2026","h_bio":"Biografie","h2_bio":"Peak-Time-Energie aus Trance &amp; Bounce","bio1":"Der Berliner DJ und Producer HugoBass303 hat Ende 2024 sein Soloprojekt gestartet und sich schnell international in der Trance- und Bounce-Szene einen Namen gemacht. Seine Produktionen verbinden euphorische Spannungsbögen, treibende Basslines und explosive Peak-Time-Drops. Eigene Vocals auf Deutsch und Englisch geben ihm eine klar erkennbare Handschrift.","bio2":"Seine DJ-Sets sind für Festivals, Mainstages und energiegeladene Clubnächte gebaut. Mit Wurzeln in Trance, Bounce, Hard Bounce und Hard House verbinden sie emotionale Breakdowns mit gnadenlosem Drive und explosiven Höhepunkten. Ideal für Peak-Time-Slots.","h_rider":"Technical Rider","h2_rider":"Booth-Anforderungen","rider2":"Pioneer DJM-V10 oder DJM-V9, oder Allen &amp; Heath Xone:96","rider3":"Professionelles Club-Monitoring erforderlich","h_photos":"Pressefotos","h2_photos":"Fotos","lede_photos":"Frei nutzbar für Event-Promotion. Höhere Auflösung auf Anfrage per Mail.","h2_book":"Anfrage in 30 Sekunden","lede_book":"Füll aus, was du weißt. Die Anfrage wird für dich geschrieben, fertig zum Kopieren oder Senden.","f_date":"Datum","f_venue":"Venue &amp; Stadt","f_len":"Set-Länge","f_name":"Dein Name &amp; Kontakt","f_out":"Deine Anfrage","o_ns":"Noch offen","o_1h":"1 Stunde","o_15h":"1,5 Stunden","o_2h":"2 Stunden","o_3h":"3 Stunden","o_dj":"DJ-Set","o_hy":"Hybrid-Set mit MC (optional)","o_live":"Live-Set mit MC (optional)","copy":"Anfrage kopieren","mailapp":"In Mail-App öffnen","k_mail":"Booking-Mail","k_web":"Website","ph_venue":"Club, Stadt","ph_name":"Name, E-Mail oder Telefon","with":"mit"},"es":{"kicker":"Press kit 2026 · DJ y productor · Berlín","newrel":"Nuevo lanzamiento","outnow":"· ya disponible en Hive Society ↗","av1":"En Sudamérica hasta el 10/02/2027.","av2":"Base en Fortaleza, Brasil – sin vuelo internacional, solo traslado regional. De vuelta en Europa desde el 11/02/2027.","featured":"▶ Set destacado","bookreq":"Pedir booking","pdfbtn":"Press kit PDF ↓","alsoin":"PDF también en","h_glance":"De un vistazo","h2_glance":"Todo lo que un booker necesita, en un minuto.","lede_glance":"Todos los datos están confirmados y actualizados.","k_solo":"Proyecto solista desde","v_solo":"Finales de 2024","k_base":"Base","v_base":"Berlín, Alemania","v_tempo":"145–175 BPM, sobre todo 155–165","k_len":"Duración del set","v_len":"1–3 horas, del opening al horario pico","k_formats":"Formatos","k_mc":"MC (opcional)","v_mc":"MC al micrófono en alemán, contratable como set híbrido o en vivo","n1":"300.000+","n2":"13.000+","n3":"10.000+","l_ml":"Oyentes mensuales","l_ts":"Streams totales","l_ig":"Seguidores en Instagram","l_sc":"Seguidores en SoundCloud","h2_sets":"Escucha y mira","lede_sets":"Sets completos, grabados en vivo.","meta1":"30/08/2025 · Colonia · 1 hora · 150.000+ vistas","t1":"En vivo en Schrotty, Colonia","p1":"Set de horario pico en Schrotty, Colonia, entre breakdowns de trance, hard bounce y edits propios.","hot":"Más visto","watch":"▶ Ver en YouTube","meta2":"16/03/2026 · Sesión de radio · tracklist completa de 33 temas","p2":"Sesión invitada para LET HIM COOK radio. Bounce, hard trance y hard techno en 33 temas, tracklist completa en la descripción del video.","h_played":"Ha tocado en","h2_played":"Escenarios","intl":"Internacional","usa":"EE. UU.","c_k":"Colonia","c_m":"Múnich","c_b":"Berlín","c_h":"Hamburgo","radio":"Sesión de radio","also":"También ha tocado para","h2_rel":"Discografía","single":"Single · Hive Society · 27/11/2026","h_bio":"Biografía","h2_bio":"Energía trance y bounce para el horario pico","bio1":"El DJ y productor berlinés HugoBass303 lanzó su proyecto solista a finales de 2024 y rápidamente ganó impulso internacional en la escena trance y bounce. Sus producciones combinan arcos de tensión eufóricos, basslines potentes y drops explosivos de horario pico. Sus voces propias en alemán e inglés le dan un sello inconfundible.","bio2":"Sus DJ sets están hechos para festivales, mainstages y noches de club de alta energía. Con raíces en trance, bounce, hard bounce y hard house, equilibran breakdowns emotivos con empuje constante y clímax explosivos. Ideal para slots de horario pico.","h_rider":"Rider técnico","h2_rider":"Requisitos de cabina","rider2":"Pioneer DJM-V10 o DJM-V9, o Allen &amp; Heath Xone:96","rider3":"Monitoreo de club profesional obligatorio","h_photos":"Fotos de prensa","h2_photos":"Fotos","lede_photos":"Uso libre para promoción de eventos. Mayor resolución por email bajo pedido.","h2_book":"Envía tu solicitud en 30 segundos","lede_book":"Completa lo que sepas. La solicitud se redacta sola, lista para copiar o enviar.","f_date":"Fecha","f_venue":"Venue y ciudad","f_len":"Duración","f_name":"Tu nombre y contacto","f_out":"Tu solicitud","o_ns":"Por definir","o_1h":"1 hora","o_15h":"1,5 horas","o_2h":"2 horas","o_3h":"3 horas","o_dj":"DJ set","o_hy":"Set híbrido con MC (opcional)","o_live":"Set en vivo con MC (opcional)","copy":"Copiar solicitud","mailapp":"Abrir en el correo","k_mail":"Email de booking","k_web":"Web","ph_venue":"Club, ciudad","ph_name":"Nombre, email o teléfono","with":"con"},"pt":{"kicker":"Press kit 2026 · DJ e produtor · Berlim","newrel":"Novo lançamento","outnow":"· já disponível pela Hive Society ↗","av1":"Na América do Sul até 10/02/2027.","av2":"Base em Fortaleza, Brasil – sem passagem internacional, só deslocamento regional. De volta à Europa a partir de 11/02/2027.","featured":"▶ Set em destaque","bookreq":"Pedir booking","pdfbtn":"Press kit PDF ↓","alsoin":"PDF também em","h_glance":"Resumo","h2_glance":"Tudo o que um booker precisa, em um minuto.","lede_glance":"Todas as informações estão confirmadas e atualizadas.","k_solo":"Projeto solo desde","v_solo":"Fim de 2024","k_base":"Base","v_base":"Berlim, Alemanha","v_tempo":"145–175 BPM, principalmente 155–165","k_len":"Duração do set","v_len":"1–3 horas, do opening ao horário de pico","k_formats":"Formatos","k_mc":"MC (opcional)","v_mc":"MC no microfone em alemão, contratável como set híbrido ou ao vivo","n1":"300.000+","n2":"13.000+","n3":"10.000+","l_ml":"Ouvintes mensais","l_ts":"Streams totais","l_ig":"Seguidores no Instagram","l_sc":"Seguidores no SoundCloud","h2_sets":"Ouça e assista","lede_sets":"Sets completos, gravados ao vivo.","meta1":"30/08/2025 · Colônia · 1 hora · 150.000+ visualizações","t1":"Ao vivo no Schrotty, Colônia","p1":"Set de horário de pico no Schrotty, em Colônia, entre breakdowns de trance, hard bounce e edits próprios.","hot":"Mais visto","watch":"▶ Assistir no YouTube","meta2":"16/03/2026 · Sessão de rádio · tracklist completa com 33 faixas","p2":"Sessão convidada para a LET HIM COOK radio. Bounce, hard trance e hard techno em 33 faixas, tracklist completa na descrição do vídeo.","h_played":"Já tocou em","h2_played":"Palcos","intl":"Internacional","usa":"EUA","c_k":"Colônia","c_m":"Munique","c_b":"Berlim","c_h":"Hamburgo","radio":"Sessão de rádio","also":"Também tocou para","h2_rel":"Discografia","single":"Single · Hive Society · 27/11/2026","h_bio":"Biografia","h2_bio":"Energia de trance e bounce para o horário de pico","bio1":"O DJ e produtor berlinense HugoBass303 lançou seu projeto solo no fim de 2024 e rapidamente ganhou impulso internacional na cena trance e bounce. Suas produções unem arcos de tensão eufóricos, basslines potentes e drops explosivos de horário de pico. Vocais próprios em alemão e inglês dão a ele uma assinatura inconfundível.","bio2":"Seus DJ sets são feitos para festivais, mainstages e noites de club de alta energia. Com raízes em trance, bounce, hard bounce e hard house, equilibram breakdowns emocionais com pressão constante e clímax explosivos. Ideal para slots de horário de pico.","h_rider":"Rider técnico","h2_rider":"Requisitos da cabine","rider2":"Pioneer DJM-V10 ou DJM-V9, ou Allen &amp; Heath Xone:96","rider3":"Monitor de club profissional obrigatório","h_photos":"Fotos de imprensa","h2_photos":"Fotos","lede_photos":"Uso livre para divulgação de eventos. Resolução maior por e-mail, sob pedido.","h2_book":"Envie um pedido em 30 segundos","lede_book":"Preencha o que souber. O pedido é escrito para você, pronto para copiar ou enviar.","f_date":"Data","f_venue":"Local e cidade","f_len":"Duração","f_name":"Seu nome e contato","f_out":"Seu pedido","o_ns":"A definir","o_1h":"1 hora","o_15h":"1,5 hora","o_2h":"2 horas","o_3h":"3 horas","o_dj":"DJ set","o_hy":"Set híbrido com MC (opcional)","o_live":"Set ao vivo com MC (opcional)","copy":"Copiar pedido","mailapp":"Abrir no app de e-mail","k_mail":"E-mail de booking","k_web":"Site","ph_venue":"Club, cidade","ph_name":"Nome, e-mail ou telefone","with":"com"},"fr":{"kicker":"Dossier de presse 2026 · DJ &amp; producteur · Berlin","newrel":"Nouvelle sortie","outnow":"· disponible sur Hive Society ↗","av1":"En Amérique du Sud jusqu’au 10/02/2027.","av2":"Basé à Fortaleza, Brésil – pas de vol international, uniquement des trajets régionaux. De retour en Europe dès le 11/02/2027.","featured":"▶ Set à la une","bookreq":"Demande de booking","pdfbtn":"Dossier de presse PDF ↓","alsoin":"PDF aussi en","h_glance":"En bref","h2_glance":"Tout ce dont un booker a besoin, en une minute.","lede_glance":"Toutes les informations sont confirmées et à jour.","k_solo":"Projet solo depuis","v_solo":"Fin 2024","k_base":"Base","v_base":"Berlin, Allemagne","v_tempo":"145–175 BPM, surtout 155–165","k_len":"Durée des sets","v_len":"1 à 3 heures, de l’opening au peak-time","k_formats":"Formats","k_mc":"MC (en option)","v_mc":"MC au micro en allemand, réservable en set hybride ou live","n1":"300&#8239;000+","n2":"13&#8239;000+","n3":"10&#8239;000+","l_ml":"Auditeurs mensuels","l_ts":"Streams au total","l_ig":"Abonnés Instagram","l_sc":"Abonnés SoundCloud","h2_sets":"Écouter &amp; regarder","lede_sets":"Sets complets, enregistrés en live.","meta1":"30/08/2025 · Cologne · 1 heure · 150&#8239;000+ vues","t1":"Live au Schrotty, Cologne","p1":"Set peak-time au Schrotty à Cologne, entre breakdowns trance, hard bounce et edits maison.","hot":"Le plus vu","watch":"▶ Voir sur YouTube","meta2":"16/03/2026 · Session radio · tracklist complète de 33 titres","p2":"Session invitée pour LET HIM COOK radio. Bounce, hard trance et hard techno sur 33 titres, tracklist complète dans la description de la vidéo.","h_played":"A joué à","h2_played":"Scènes","intl":"International","usa":"USA","c_k":"Cologne","c_m":"Munich","c_b":"Berlin","c_h":"Hambourg","radio":"Session radio","also":"A aussi joué pour","h2_rel":"Discographie","single":"Single · Hive Society · 27/11/2026","h_bio":"Biographie","h2_bio":"L’énergie peak-time de la trance &amp; du bounce","bio1":"DJ et producteur basé à Berlin, HugoBass303 a lancé son projet solo fin 2024 et s’est rapidement fait un nom à l’international dans la scène trance et bounce. Ses productions mêlent montées euphoriques, basslines puissantes et drops explosifs taillés pour le peak-time. Ses propres voix en allemand et en anglais lui donnent une signature immédiatement reconnaissable.","bio2":"Ses DJ sets sont pensés pour les festivals, les mainstages et les nuits club à haute énergie. Ancrés dans la trance, le bounce, le hard bounce et la hard house, ils alternent breakdowns émotionnels et drive implacable jusqu’à des climax explosifs. Idéal pour les créneaux peak-time.","h_rider":"Fiche technique","h2_rider":"Équipement en cabine","rider2":"Pioneer DJM-V10 ou DJM-V9, ou Allen &amp; Heath Xone:96","rider3":"Retours club professionnels requis","h_photos":"Photos presse","h2_photos":"Photos","lede_photos":"Libres d’utilisation pour la promo d’événements. Haute résolution sur demande par e-mail.","h2_book":"Envoyez une demande en 30 secondes","lede_book":"Remplissez ce que vous savez. La demande est rédigée pour vous, prête à copier ou envoyer.","f_date":"Date","f_venue":"Lieu &amp; ville","f_len":"Durée du set","f_name":"Votre nom &amp; contact","f_out":"Votre demande","o_ns":"À définir","o_1h":"1 heure","o_15h":"1 h 30","o_2h":"2 heures","o_3h":"3 heures","o_dj":"DJ set","o_hy":"Set hybride avec MC (en option)","o_live":"Set live avec MC (en option)","copy":"Copier la demande","mailapp":"Ouvrir dans la messagerie","k_mail":"E-mail booking","k_web":"Site web","ph_venue":"Club, ville","ph_name":"Nom, e-mail ou téléphone","with":"avec"},"it":{"kicker":"Press kit 2026 · DJ &amp; producer · Berlino","newrel":"Nuova uscita","outnow":"· ora su Hive Society ↗","av1":"In Sud America fino al 10/02/2027.","av2":"Base a Fortaleza, Brasile – nessun volo internazionale, solo spostamenti regionali. Di nuovo in Europa dall’11/02/2027.","featured":"▶ Set in evidenza","bookreq":"Richiesta di booking","pdfbtn":"Press kit PDF ↓","alsoin":"PDF anche in","h_glance":"In breve","h2_glance":"Tutto ciò che serve a un booker, in un minuto.","lede_glance":"Tutti i dati sono confermati e aggiornati.","k_solo":"Progetto solista dal","v_solo":"Fine 2024","k_base":"Base","v_base":"Berlino, Germania","v_tempo":"145–175 BPM, soprattutto 155–165","k_len":"Durata dei set","v_len":"1–3 ore, dall’opening al peak-time","k_formats":"Formati","k_mc":"MC (opzionale)","v_mc":"MC al microfono in tedesco, prenotabile come set ibrido o live","n1":"300.000+","n2":"13.000+","n3":"10.000+","l_ml":"Ascoltatori mensili","l_ts":"Stream totali","l_ig":"Follower su Instagram","l_sc":"Follower su SoundCloud","h2_sets":"Ascolta &amp; guarda","lede_sets":"Set completi, registrati dal vivo.","meta1":"30/08/2025 · Colonia · 1 ora · 150.000+ visualizzazioni","t1":"Live allo Schrotty, Colonia","p1":"Set peak-time allo Schrotty di Colonia, tra breakdown trance, hard bounce ed edit personali.","hot":"Il più visto","watch":"▶ Guarda su YouTube","meta2":"16/03/2026 · Sessione radio · tracklist completa di 33 brani","p2":"Sessione ospite per LET HIM COOK radio. Bounce, hard trance e hard techno in 33 brani, tracklist completa nella descrizione del video.","h_played":"Ha suonato a","h2_played":"Palchi","intl":"Internazionale","usa":"USA","c_k":"Colonia","c_m":"Monaco di Baviera","c_b":"Berlino","c_h":"Amburgo","radio":"Sessione radio","also":"Ha suonato anche per","h2_rel":"Discografia","single":"Single · Hive Society · 27/11/2026","h_bio":"Biografia","h2_bio":"L’energia peak-time di trance &amp; bounce","bio1":"Il DJ e producer berlinese HugoBass303 ha lanciato il suo progetto solista a fine 2024 e si è fatto rapidamente strada a livello internazionale nella scena trance e bounce. Le sue produzioni uniscono build-up euforici, bassline incalzanti e drop esplosivi da peak-time. Le sue voci in tedesco e inglese gli danno un’impronta inconfondibile.","bio2":"I suoi DJ set sono pensati per festival, mainstage e serate club ad alta energia. Radicati in trance, bounce, hard bounce e hard house, alternano breakdown emotivi a una spinta implacabile e climax esplosivi. Ideali per gli slot peak-time.","h_rider":"Rider tecnico","h2_rider":"Requisiti della consolle","rider2":"Pioneer DJM-V10 o DJM-V9, oppure Allen &amp; Heath Xone:96","rider3":"Monitor da club professionali richiesti","h_photos":"Foto stampa","h2_photos":"Foto","lede_photos":"Liberamente utilizzabili per la promozione di eventi. Alta risoluzione su richiesta via email.","h2_book":"Invia una richiesta in 30 secondi","lede_book":"Compila ciò che sai. La richiesta viene scritta per te, pronta da copiare o inviare.","f_date":"Data","f_venue":"Locale &amp; città","f_len":"Durata del set","f_name":"Il tuo nome &amp; contatto","f_out":"La tua richiesta","o_ns":"Da definire","o_1h":"1 ora","o_15h":"1,5 ore","o_2h":"2 ore","o_3h":"3 ore","o_dj":"DJ set","o_hy":"Set ibrido con MC (opzionale)","o_live":"Set live con MC (opzionale)","copy":"Copia richiesta","mailapp":"Apri nell’app email","k_mail":"Email booking","k_web":"Sito","ph_venue":"Club, città","ph_name":"Nome, email o telefono","with":"con"}};
+  var PDF={"en":"https://www.dropbox.com/scl/fi/17aqqdtbbu7zw40kvkc09/HugoBass303_Presskit_2026_EN.pdf?rlkey=flwgxfozbavwmatxjd3dwlnda&dl=1","de":"https://www.dropbox.com/scl/fi/obi6r8san7x1rs8goyzxf/HugoBass303_Presskit_2026_DE.pdf?rlkey=sf14rhx9rtd0l59awxqyydm48&dl=1","pt":"https://www.dropbox.com/scl/fi/s5vyyazaigvb6j4ju9syn/HugoBass303_Presskit_2026_PT.pdf?rlkey=s9r2jh0a7f1ym0xc6lj3h45uh&dl=1","es":"https://www.dropbox.com/scl/fi/1ppmvh4rffarv5duudfm3/HugoBass303_Presskit_2026_ES.pdf?rlkey=kpbao2x552pdry3h4usjojb65&dl=1","fr":"https://www.dropbox.com/scl/fi/ipulztx5fngmzwa9nfkn7/HugoBass303_Presskit_2026_FR.pdf?rlkey=qxh2mlzegwoz1t36dkwwacgmw&dl=1"};
+  var els=[].slice.call(document.querySelectorAll('[data-t]')),phs=[].slice.call(document.querySelectorAll('[data-tp]'));
+  var EN={};els.forEach(function(e){EN[e.getAttribute('data-t')]=e.innerHTML;});
+  EN.ph_venue='Club, City';EN.ph_name='Name, email or phone';T.en=EN;
+  var btns=[].slice.call(document.querySelectorAll('.lang button'));
+  function setLang(l,save){
+    if(!T[l])l='en';
+    els.forEach(function(e){var v=T[l][e.getAttribute('data-t')];if(v!=null)e.innerHTML=v;});
+    phs.forEach(function(e){var v=T[l][e.getAttribute('data-tp')];if(v!=null)e.setAttribute('placeholder',v);});
+    document.documentElement.lang=l;
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-l')===l?'true':'false');});
+    var p=document.getElementById('pdfbtn');if(p)p.href=PDF[l]||PDF.en;
+    if(save){try{localStorage.setItem('hb303lang',l);}catch(e){}}
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-l'),true);});});
+  var l='en';
+  try{var q=new URLSearchParams(location.search).get('lang');if(q&&T[q]){l=q;}else{var s=localStorage.getItem('hb303lang');if(s&&T[s])l=s;}}catch(e){}
+  setLang(l,false);
 })();
 </script>
 </body>
