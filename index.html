@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>HugoBass303 – DJ / Producer Berlin</title>
-<meta name="description" content="HugoBass303 – DJ / Producer aus Berlin. Bounce, Trance, Hard Dance. Sets, Shows, Musik und Booking.">
+<meta name="description" content="HugoBass303 – DJ / producer from Berlin. Bounce, trance, hard dance. Sets, shows, music and booking.">
 <meta property="og:title" content="HugoBass303">
 <meta property="og:description" content="DJ / Producer Berlin – Bounce · Trance · Hard Dance">
 <meta property="og:image" content="https://hugobass303.com/photo.webp">
@@ -123,7 +123,11 @@ section:last-of-type{border-bottom:0}
 .avail{display:flex;gap:10px;align-items:flex-start;margin:16px 0 4px;background:var(--tile);border-left:3px solid var(--red);border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.45}
 .avail i{flex:0 0 8px;height:8px;margin-top:6px;border-radius:50%;background:#2bd66a;box-shadow:0 0 0 0 rgba(43,214,106,.6);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 8px rgba(43,214,106,0)}100%{box-shadow:0 0 0 0 rgba(43,214,106,0)}}
-.avail b{font-weight:500}.avail span{color:var(--muted)}
+.avail b{font-weight:500}.avail .m{color:var(--muted)}
+.lang{position:fixed;top:calc(10px + env(safe-area-inset-top));right:10px;z-index:20;display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(0,0,0,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.15)}
+.lang button{border:0;background:transparent;color:rgba(255,255,255,.7);font:500 11px/1 "IBM Plex Sans",system-ui,sans-serif;letter-spacing:.06em;padding:6px 7px;border-radius:999px;cursor:pointer}
+.lang button:hover{color:#fff}
+.lang button[aria-pressed="true"]{background:var(--red);color:#fff}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 2px}
 .stat{background:var(--tile);border-radius:10px;padding:12px 8px;text-align:center}
 .stat b{display:block;font-family:"Fjalla One",sans-serif;font-weight:400;font-size:clamp(20px,6vw,28px);line-height:1.1}
@@ -148,6 +152,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;letter-spacing:.14em;
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i0" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.6 14.4a.6.6 0 0 1-.9.2c-2.4-1.5-5.4-1.8-9-1a.6.6 0 1 1-.3-1.2c3.9-.9 7.2-.5 9.9 1.1.3.2.4.6.3.9zm1.2-2.7a.8.8 0 0 1-1 .3c-2.7-1.7-6.9-2.2-10.1-1.2a.8.8 0 1 1-.5-1.5c3.7-1.1 8.3-.6 11.4 1.4.4.2.5.7.2 1zm.1-2.8C14.7 9 9.3 8.8 6.2 9.8a.9.9 0 1 1-.6-1.8c3.6-1.1 9.5-.9 13.2 1.3a.9.9 0 0 1-.9 1.6z"/></symbol><symbol id="i1" viewBox="0 0 24 24"><path d="M1 14.5h1v3H1zm2-1.5h1v4.5H3zm2-1h1v5.5H5zm2-1.5h1v7H7zm2-.5h1v7.5H9zm2-1.5h1v9h-1zm2.5-.5c.6-.3 1.3-.5 2-.5a5 5 0 0 1 5 4.6A2.7 2.7 0 0 1 20.3 17.5H13.5V8z"/></symbol><symbol id="i2" viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.3 5.4a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6z"/></symbol><symbol id="i3" viewBox="0 0 24 24"><path d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.3 6.2V8.6a7.9 7.9 0 0 0 4.4 1.4V6.7a4.5 4.5 0 0 1-4.4-4.7z"/></symbol><symbol id="i4" viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15V9l5.8 3-5.8 3z"/></symbol><symbol id="i5" viewBox="0 0 24 24"><path d="M0 18.5L7.3 5.5H24l-7.3 13z"/></symbol><symbol id="i6" viewBox="0 0 24 24"><path d="M19 2.5v12.7a3.3 3.3 0 1 1-2-3V6.6L9 8.3v8.9a3.3 3.3 0 1 1-2-3V5.3z"/></symbol><symbol id="i7" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></symbol><symbol id="i8" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.4V17h16V7.4l-8 5.3-8-5.3zM5.6 7l6.4 4.3L18.4 7H5.6z"/></symbol></svg>
 <div class="bg" aria-hidden="true"><video id="bgv" data-portrait="bg_portrait.mp4" data-landscape="bg_landscape.mp4" autoplay muted loop playsinline preload="auto" disablepictureinpicture></video></div>
 
+<nav class="lang" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="de">DE</button><button type="button" data-l="es">ES</button><button type="button" data-l="pt">PT</button><button type="button" data-l="fr">FR</button><button type="button" data-l="it">IT</button></nav>
 <main class="card">
   <div class="photo"><video class="hv" data-portrait="bg_portrait.mp4" data-landscape="bg_landscape.mp4" autoplay muted loop playsinline preload="auto" disablepictureinpicture aria-hidden="true"></video><img src="photo.webp" alt="HugoBass303" width="900" height="900"></div>
   <h1 class="name f"><span>HugoBass</span><b>303</b></h1>
@@ -161,83 +166,83 @@ footer{text-align:center;color:var(--muted);font-size:11px;letter-spacing:.14em;
     <a href="https://hugobass303.bandcamp.com/" target="_blank" rel="noopener" aria-label="Bandcamp"><svg aria-hidden="true"><use href="#i5"/></svg></a>
   </nav>
 
-  <a class="avail" href="#contact" style="text-decoration:none;color:inherit"><i aria-hidden="true"></i><div><b>Bis 10.02.2027 in Südamerika buchbar</b> – Basis Fortaleza, Brasilien, nur Anreise in der Region.<br><span>Ab 11.02.2027 wieder in Europa.</span></div></a>
+  <a class="avail" href="#contact" style="text-decoration:none;color:inherit"><i aria-hidden="true"></i><div><b data-t="avail_b">Available in South America until 10 Feb 2027</b><span data-t="avail_t"> – based in Fortaleza, Brazil, regional travel only.</span><br><span class="m" data-t="avail_s">Back in Europe from 11 Feb 2027.</span></div></a>
   <div class="stats">
-    <div class="stat"><b>300.000+</b><span>Streams</span></div>
-    <div class="stat"><b>13.000+</b><span>Instagram</span></div>
-    <div class="stat"><b>10.000+</b><span>SoundCloud</span></div>
+    <div class="stat"><b data-t="n1">300,000+</b><span>Streams</span></div>
+    <div class="stat"><b data-t="n2">13,000+</b><span>Instagram</span></div>
+    <div class="stat"><b data-t="n3">10,000+</b><span>SoundCloud</span></div>
   </div>
 
   <nav class="tabs" aria-label="Bereiche">
-    <a href="#radio" class="on">Let Him Cook Radio</a><a href="#live">Live in Köln</a><a href="#shows">Upcoming Shows</a><a href="#music">Music</a><a href="#played">Gespielt bei</a><a href="#contact">Booking &amp; Presskit</a>
+    <a href="#radio" class="on">Let Him Cook Radio</a><a href="#live" data-t="live">Live in Cologne</a><a href="#shows" data-t="shows">Upcoming Shows</a><a href="#music" data-t="music">Music</a><a href="#played" data-t="played">Played at</a><a href="#contact" data-t="booking">Booking &amp; Press kit</a>
   </nav>
 
   <section id="radio">
     <div class="sh"><h2 class="f">Let Him Cook Radio | Full Set</h2></div>
-    <button class="yt big" data-id="Ir1u15xBMsI" aria-label="Video abspielen: Let Him Cook Radio"><img src="https://i.ytimg.com/vi/Ir1u15xBMsI/hqdefault.jpg" alt="" loading="lazy"><span class="cap">HugoBass303 | Let Him Cook Radio</span><span class="pl"><svg aria-hidden="true"><use href="#i7"/></svg></span></button>
+    <button class="yt big" data-id="Ir1u15xBMsI" aria-label="Play video: Let Him Cook Radio"><img src="https://i.ytimg.com/vi/Ir1u15xBMsI/hqdefault.jpg" alt="" loading="lazy"><span class="cap">HugoBass303 | Let Him Cook Radio</span><span class="pl"><svg aria-hidden="true"><use href="#i7"/></svg></span></button>
   </section>
 
   <section id="live">
-    <div class="sh"><h2 class="f">Live in Köln</h2><div class="nav"><button data-dir="-1" aria-label="Zurück">‹</button><button data-dir="1" aria-label="Weiter">›</button></div></div>
+    <div class="sh"><h2 class="f" data-t="live">Live in Cologne</h2><div class="nav"><button data-dir="-1" aria-label="Back">‹</button><button data-dir="1" aria-label="Next">›</button></div></div>
     <div class="row">
-      <div class="vid"><button class="yt" data-id="JYqqrgNAOmI" aria-label="Video abspielen: Live in Köln"><img src="https://i.ytimg.com/vi/JYqqrgNAOmI/hqdefault.jpg" alt="" loading="lazy"><span class="pl"><svg aria-hidden="true"><use href="#i7"/></svg></span></button><p class="vt">Live in Köln</p></div>
-      <div class="vid"><button class="yt" data-id="8IX3AfHV75E" aria-label="Video abspielen: Live @ Ehrenfeld XL"><img src="https://i.ytimg.com/vi/8IX3AfHV75E/hqdefault.jpg" alt="" loading="lazy"><span class="pl"><svg aria-hidden="true"><use href="#i7"/></svg></span></button><p class="vt">Live @ Ehrenfeld XL, Köln</p></div>
+      <div class="vid"><button class="yt" data-id="JYqqrgNAOmI" aria-label="Play video: Live in Cologne"><img src="https://i.ytimg.com/vi/JYqqrgNAOmI/hqdefault.jpg" alt="" loading="lazy"><span class="pl"><svg aria-hidden="true"><use href="#i7"/></svg></span></button><p class="vt" data-t="live">Live in Cologne</p></div>
+      <div class="vid"><button class="yt" data-id="8IX3AfHV75E" aria-label="Play video: Live @ Ehrenfeld XL"><img src="https://i.ytimg.com/vi/8IX3AfHV75E/hqdefault.jpg" alt="" loading="lazy"><span class="pl"><svg aria-hidden="true"><use href="#i7"/></svg></span></button><p class="vt">Live @ Ehrenfeld XL, <span data-t="c_k">Cologne</span></p></div>
     </div>
   </section>
 
   <section id="shows">
-    <div class="sh"><h2 class="f">Upcoming Shows</h2></div>
+    <div class="sh"><h2 class="f" data-t="shows">Upcoming Shows</h2></div>
     <div class="list" id="gigs">
-      <div class="date" data-date="2026-10-23"><div class="db"><small>OKT</small><b>23</b><small>2026</small></div><div class="di"><strong>Un.Ceen · Südpol</strong><span>Hamburg</span><a class="btn red" href="https://www.tixforgigs.com/de-de/Event/76571/unceen-w-afem-syko-sudpol-hamburg" target="_blank" rel="noopener">Tickets</a></div></div>
+      <div class="date" data-date="2026-10-23"><div class="db"><small>OKT</small><b>23</b><small>2026</small></div><div class="di"><strong>Un.Ceen · Südpol</strong><span data-t="c_h">Hamburg</span><a class="btn red" href="https://www.tixforgigs.com/de-de/Event/76571/unceen-w-afem-syko-sudpol-hamburg" target="_blank" rel="noopener">Tickets</a></div></div>
     </div>
-    <p class="empty" id="nogigs" hidden>Neue Dates werden gerade fixiert. Bis 10.02.2027 bin ich in Südamerika buchbar, ab 11.02.2027 wieder in Europa.<br><a class="btn red" style="display:inline-block;margin-top:12px" href="mailto:hugobass303@gmail.com?subject=Booking%20HugoBass303">Date anfragen</a></p>
+    <p class="empty" id="nogigs" hidden><span data-t="nogigs">New dates are being confirmed. Bookable in South America until 10 Feb 2027, back in Europe from 11 Feb 2027.</span><br><a class="btn red" style="display:inline-block;margin-top:12px" href="mailto:hugobass303@gmail.com?subject=Booking%20HugoBass303" data-t="btn_date">Request a date</a></p>
   </section>
 
   <section id="music">
-    <div class="sh"><h2 class="f">Music</h2><div class="nav"><button data-dir="-1" aria-label="Zurück">‹</button><button data-dir="1" aria-label="Weiter">›</button></div></div>
+    <div class="sh"><h2 class="f" data-t="music">Music</h2><div class="nav"><button data-dir="-1" aria-label="Back">‹</button><button data-dir="1" aria-label="Next">›</button></div></div>
     <div class="row"><div class="grid2">
-      <a class="track" href="https://open.spotify.com/album/1dJykwNwiHlcJ4wJD76mnO" target="_blank" rel="noopener"><div class="cv"><span>EG</span><img src="https://i1.sndcdn.com/artworks-TX6VsgPvbOWC-0-t500x500.jpg" alt="Cover Esta Gata" loading="lazy" onerror="this.remove()"><i><svg aria-hidden="true"><use href="#i7"/></svg></i></div><div class="di"><span class="tag">NEU</span><strong>Esta Gata</strong><span>HugoBass303 · Hive Society</span><span class="btn">Play</span></div></a>
-      <a class="track" href="https://open.spotify.com/album/3YKCZRZh64Wm6Tz57ePeS5" target="_blank" rel="noopener"><div class="cv"><span>AP</span><img src="https://i.scdn.co/image/ab67616d0000b2731774a84b191289528b212582" alt="Cover Autopilot" loading="lazy" onerror="this.remove()"><i><svg aria-hidden="true"><use href="#i7"/></svg></i></div><div class="di"><strong>Autopilot</strong><span>HugoBass303, Suitside</span><span class="btn">Play</span></div></a>
-      <a class="track" href="https://open.spotify.com/track/0eVF5W1iJSmJkCGPvPWDJ3" target="_blank" rel="noopener"><div class="cv"><span>BR</span><img src="https://i.scdn.co/image/ab67616d0000b273279d11a876827586a0a0de8f" alt="Cover Bounce Ryders" loading="lazy" onerror="this.remove()"><i><svg aria-hidden="true"><use href="#i7"/></svg></i></div><div class="di"><strong>Bounce Ryders</strong><span>HugoBass303, BabaBass3000</span><span class="btn">Play</span></div></a>
-      <a class="track" href="https://music.apple.com/de/album/1895229611" target="_blank" rel="noopener"><div class="cv"><span>DS</span><img src="https://linkstorage.linkfire.com/medialinks/images/8262fbe4-8b0e-456e-815a-a95d258d881d/artwork-440x440.jpg" alt="Cover Dachschaden" loading="lazy" onerror="this.remove()"><i><svg aria-hidden="true"><use href="#i7"/></svg></i></div><div class="di"><strong>Dachschaden</strong><span>HugoBass303, MIESS</span><span class="btn">Play</span></div></a>
-      <a class="track" href="https://lnk.to/Fiebertraum." target="_blank" rel="noopener"><div class="cv"><span>FT</span><img src="https://linkstorage.linkfire.com/medialinks/images/7fc4d3ce-956e-4564-b9b9-95fe3ef1a58e/artwork-440x440.jpg" alt="Cover Fiebertraum EP" loading="lazy" onerror="this.remove()"><i><svg aria-hidden="true"><use href="#i7"/></svg></i></div><div class="di"><strong>Fiebertraum EP</strong><span>HugoBass303</span><span class="btn">Play</span></div></a>
-      <a class="track" href="https://open.spotify.com/track/2xeCtvqKDiEufP9oGKwD8m" target="_blank" rel="noopener"><div class="cv"><span>EV</span><img src="https://i.scdn.co/image/ab67616d0000b27355452b12120678ea429603c1" alt="Cover Everybody" loading="lazy" onerror="this.remove()"><i><svg aria-hidden="true"><use href="#i7"/></svg></i></div><div class="di"><strong>Everybody</strong><span>HugoBass303, BabaBass3000</span><span class="btn">Play</span></div></a>
-      <a class="track" href="https://open.spotify.com/track/4FRgkBg2MpLL9iLLSxSUrp" target="_blank" rel="noopener"><div class="cv"><span>HP</span><img src="https://i.scdn.co/image/ab67616d0000b273e3129e3320b91f54292ceda7" alt="Cover Heat This Party" loading="lazy" onerror="this.remove()"><i><svg aria-hidden="true"><use href="#i7"/></svg></i></div><div class="di"><strong>Heat This Party</strong><span>BabaBass3000, HugoBass303, Sachsentrance</span><span class="btn">Play</span></div></a>
+      <a class="track" href="https://open.spotify.com/album/1dJykwNwiHlcJ4wJD76mnO" target="_blank" rel="noopener"><div class="cv"><span>EG</span><img src="https://i1.sndcdn.com/artworks-TX6VsgPvbOWC-0-t500x500.jpg" alt="Cover Esta Gata" loading="lazy" onerror="this.remove()"><i><svg aria-hidden="true"><use href="#i7"/></svg></i></div><div class="di"><span class="tag" data-t="new">NEW</span><strong>Esta Gata</strong><span>HugoBass303 · Hive Society</span><span class="btn" data-t="play">Play</span></div></a>
+      <a class="track" href="https://open.spotify.com/album/3YKCZRZh64Wm6Tz57ePeS5" target="_blank" rel="noopener"><div class="cv"><span>AP</span><img src="https://i.scdn.co/image/ab67616d0000b2731774a84b191289528b212582" alt="Cover Autopilot" loading="lazy" onerror="this.remove()"><i><svg aria-hidden="true"><use href="#i7"/></svg></i></div><div class="di"><strong>Autopilot</strong><span>HugoBass303, Suitside</span><span class="btn" data-t="play">Play</span></div></a>
+      <a class="track" href="https://open.spotify.com/track/0eVF5W1iJSmJkCGPvPWDJ3" target="_blank" rel="noopener"><div class="cv"><span>BR</span><img src="https://i.scdn.co/image/ab67616d0000b273279d11a876827586a0a0de8f" alt="Cover Bounce Ryders" loading="lazy" onerror="this.remove()"><i><svg aria-hidden="true"><use href="#i7"/></svg></i></div><div class="di"><strong>Bounce Ryders</strong><span>HugoBass303, BabaBass3000</span><span class="btn" data-t="play">Play</span></div></a>
+      <a class="track" href="https://music.apple.com/de/album/1895229611" target="_blank" rel="noopener"><div class="cv"><span>DS</span><img src="https://linkstorage.linkfire.com/medialinks/images/8262fbe4-8b0e-456e-815a-a95d258d881d/artwork-440x440.jpg" alt="Cover Dachschaden" loading="lazy" onerror="this.remove()"><i><svg aria-hidden="true"><use href="#i7"/></svg></i></div><div class="di"><strong>Dachschaden</strong><span>HugoBass303, MIESS</span><span class="btn" data-t="play">Play</span></div></a>
+      <a class="track" href="https://lnk.to/Fiebertraum." target="_blank" rel="noopener"><div class="cv"><span>FT</span><img src="https://linkstorage.linkfire.com/medialinks/images/7fc4d3ce-956e-4564-b9b9-95fe3ef1a58e/artwork-440x440.jpg" alt="Cover Fiebertraum EP" loading="lazy" onerror="this.remove()"><i><svg aria-hidden="true"><use href="#i7"/></svg></i></div><div class="di"><strong>Fiebertraum EP</strong><span>HugoBass303</span><span class="btn" data-t="play">Play</span></div></a>
+      <a class="track" href="https://open.spotify.com/track/2xeCtvqKDiEufP9oGKwD8m" target="_blank" rel="noopener"><div class="cv"><span>EV</span><img src="https://i.scdn.co/image/ab67616d0000b27355452b12120678ea429603c1" alt="Cover Everybody" loading="lazy" onerror="this.remove()"><i><svg aria-hidden="true"><use href="#i7"/></svg></i></div><div class="di"><strong>Everybody</strong><span>HugoBass303, BabaBass3000</span><span class="btn" data-t="play">Play</span></div></a>
+      <a class="track" href="https://open.spotify.com/track/4FRgkBg2MpLL9iLLSxSUrp" target="_blank" rel="noopener"><div class="cv"><span>HP</span><img src="https://i.scdn.co/image/ab67616d0000b273e3129e3320b91f54292ceda7" alt="Cover Heat This Party" loading="lazy" onerror="this.remove()"><i><svg aria-hidden="true"><use href="#i7"/></svg></i></div><div class="di"><strong>Heat This Party</strong><span>BabaBass3000, HugoBass303, Sachsentrance</span><span class="btn" data-t="play">Play</span></div></a>
     </div></div>
   </section>
 
   <section id="played">
-    <div class="sh"><h2 class="f">Gespielt bei</h2></div>
+    <div class="sh"><h2 class="f" data-t="played">Played at</h2></div>
     <div class="venues">
-      <a class="venue" href="https://www.instagram.com/raveout500/" target="_blank" rel="noopener"><strong>RAVE OUT 500</strong><span>International</span></a>
-      <a class="venue" href="https://www.instagram.com/neo_bounce/" target="_blank" rel="noopener"><strong>NEO BOUNCE</strong><span>Los Angeles, USA</span></a>
-      <a class="venue" href="https://www.instagram.com/blackroom.us/" target="_blank" rel="noopener"><strong>BLACKROOM</strong><span>Miami, USA</span></a>
-      <a class="venue" href="https://www.instagram.com/schrotty.culture/" target="_blank" rel="noopener"><strong>Schrotty / Ehrenfeld XL</strong><span>Köln</span></a>
-      <a class="venue" href="https://www.instagram.com/artheaterkoeln/" target="_blank" rel="noopener"><strong>Artheater</strong><span>Köln</span></a>
+      <a class="venue" href="https://www.instagram.com/raveout500/" target="_blank" rel="noopener"><strong>RAVE OUT 500</strong><span data-t="intl">International</span></a>
+      <a class="venue" href="https://www.instagram.com/neo_bounce/" target="_blank" rel="noopener"><strong>NEO BOUNCE</strong><span>Los Angeles, <span data-t="usa">USA</span></span></a>
+      <a class="venue" href="https://www.instagram.com/blackroom.us/" target="_blank" rel="noopener"><strong>BLACKROOM</strong><span>Miami, <span data-t="usa">USA</span></span></a>
+      <a class="venue" href="https://www.instagram.com/schrotty.culture/" target="_blank" rel="noopener"><strong>Schrotty / Ehrenfeld XL</strong><span data-t="c_k">Cologne</span></a>
+      <a class="venue" href="https://www.instagram.com/artheaterkoeln/" target="_blank" rel="noopener"><strong>Artheater</strong><span data-t="c_k">Cologne</span></a>
       <a class="venue" href="https://www.instagram.com/rotunde_bochum/" target="_blank" rel="noopener"><strong>Rotunde</strong><span>Bochum · Polaar</span></a>
-      <a class="venue" href="https://rote-sonne.com/" target="_blank" rel="noopener"><strong>Rote Sonne</strong><span>München · slippy series</span></a>
-      <a class="venue" href="https://www.instagram.com/lokschuppenberlin/" target="_blank" rel="noopener"><strong>Lokschuppen</strong><span>Berlin · Floorwärts, SIGNALS</span></a>
-      <a class="venue" href="https://www.kuehlhaus.net/" target="_blank" rel="noopener"><strong>Kühlhaus</strong><span>Berlin</span></a>
-      <div class="venue"><strong>ÆDEN</strong><span>Berlin · Hyperflow</span></div>
-      <a class="venue" href="https://www.instagram.com/goatball_berlin/" target="_blank" rel="noopener"><strong>Goatball</strong><span>Berlin</span></a>
-      <div class="venue"><strong>RAW Yard Opening</strong><span>Berlin · Klangknospe</span></div>
-      <a class="venue" href="https://suedpol.org/" target="_blank" rel="noopener"><strong>Südpol</strong><span>Hamburg · un.ceen</span></a>
-      <div class="venue"><strong>Buback / 690</strong><span>Hamburg</span></div>
-      <a class="venue" href="https://www.instagram.com/lethimcook.radio/" target="_blank" rel="noopener"><strong>Let Him Cook Radio</strong><span>Radio-Session</span></a>
+      <a class="venue" href="https://rote-sonne.com/" target="_blank" rel="noopener"><strong>Rote Sonne</strong><span><span data-t="c_m">Munich</span> · slippy series</span></a>
+      <a class="venue" href="https://www.instagram.com/lokschuppenberlin/" target="_blank" rel="noopener"><strong>Lokschuppen</strong><span><span data-t="c_b">Berlin</span> · Floorwärts, SIGNALS</span></a>
+      <a class="venue" href="https://www.kuehlhaus.net/" target="_blank" rel="noopener"><strong>Kühlhaus</strong><span data-t="c_b">Berlin</span></a>
+      <div class="venue"><strong>ÆDEN</strong><span><span data-t="c_b">Berlin</span> · Hyperflow</span></div>
+      <a class="venue" href="https://www.instagram.com/goatball_berlin/" target="_blank" rel="noopener"><strong>Goatball</strong><span data-t="c_b">Berlin</span></a>
+      <div class="venue"><strong>RAW Yard Opening</strong><span><span data-t="c_b">Berlin</span> · Klangknospe</span></div>
+      <a class="venue" href="https://suedpol.org/" target="_blank" rel="noopener"><strong>Südpol</strong><span><span data-t="c_h">Hamburg</span> · un.ceen</span></a>
+      <div class="venue"><strong>Buback / 690</strong><span data-t="c_h">Hamburg</span></div>
+      <a class="venue" href="https://www.instagram.com/lethimcook.radio/" target="_blank" rel="noopener"><strong>Let Him Cook Radio</strong><span data-t="radio">Radio session</span></a>
     </div>
-    <p class="also">Außerdem gespielt für Candyflip · DUALISM · I Love Modus</p>
+    <p class="also"><span data-t="also">Also played for</span> Candyflip · DUALISM · I Love Modus</p>
   </section>
 
   <section id="contact">
-    <div class="sh"><h2 class="f">Booking &amp; Presskit</h2></div>
+    <div class="sh"><h2 class="f" data-t="booking">Booking &amp; Press kit</h2></div>
     <div class="contact">
-      <p class="bio">DJ und Producer aus Berlin. Peak-Time-Energie aus Trance, Bounce, Hard Bounce und Hard House. Optional mit MC am Mic auf Deutsch, als Hybrid- oder Live-Set dazubuchbar. Releases auf Hive Society, Polyamor, Sachsentrance und Tipsy Dreamer.</p>
+      <p class="bio" data-t="bio">DJ and producer from Berlin. Peak-time energy from trance, bounce, hard bounce and hard house. Optional MC on the mic in German, bookable as a hybrid or live set. Releases on Hive Society, Polyamor, Sachsentrance and Tipsy Dreamer.</p>
       Booking: <a href="mailto:hugobass303@gmail.com?subject=Booking%20HugoBass303">hugobass303@gmail.com</a>
       <div class="kit">
-        <a class="btn red" href="mailto:hugobass303@gmail.com?subject=Booking%20HugoBass303">Booking anfragen</a>
-        <a class="btn" href="/presskit/">Presskit online ansehen</a>
+        <a class="btn red" href="mailto:hugobass303@gmail.com?subject=Booking%20HugoBass303" data-t="btn_book">Booking request</a>
+        <a class="btn" id="kitlink" href="/presskit/" data-t="btn_kit">View press kit online</a>
       </div>
-      <div class="langs">Presskit als PDF:
+      <div class="langs"><span data-t="pdf">Press kit as PDF:</span>
         <a href="https://www.dropbox.com/scl/fi/obi6r8san7x1rs8goyzxf/HugoBass303_Presskit_2026_DE.pdf?rlkey=sf14rhx9rtd0l59awxqyydm48&amp;dl=1">DE</a> ·
         <a href="https://www.dropbox.com/scl/fi/17aqqdtbbu7zw40kvkc09/HugoBass303_Presskit_2026_EN.pdf?rlkey=flwgxfozbavwmatxjd3dwlnda&amp;dl=1">EN</a> ·
         <a href="https://www.dropbox.com/scl/fi/1ppmvh4rffarv5duudfm3/HugoBass303_Presskit_2026_ES.pdf?rlkey=kpbao2x552pdry3h4usjojb65&amp;dl=1">ES</a> ·
@@ -281,6 +286,33 @@ footer{text-align:center;color:var(--muted);font-size:11px;letter-spacing:.14em;
   var tabs=[].slice.call(document.querySelectorAll('.tabs a'));
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){tabs.forEach(function(t){var on=t.getAttribute('href')==='#'+e.target.id;t.classList.toggle('on',on);if(on&&t.scrollIntoView)t.parentNode.scrollTo({left:t.offsetLeft-20,behavior:'smooth'});});}});},{rootMargin:'-40% 0px -55% 0px'});
   document.querySelectorAll('main section').forEach(function(s){io.observe(s);});
+})();
+</script>
+<script>
+(function(){
+  var T={
+    de:{n1:"300.000+",n2:"13.000+",n3:"10.000+",avail_b:"Bis 10.02.2027 in Südamerika buchbar",avail_t:" – Basis Fortaleza, Brasilien, nur Anreise in der Region.",avail_s:"Ab 11.02.2027 wieder in Europa.",live:"Live in Köln",shows:"Nächste Shows",music:"Musik",played:"Gespielt bei",booking:"Booking &amp; Presskit",nogigs:"Neue Dates werden gerade fixiert. Bis 10.02.2027 in Südamerika buchbar, ab 11.02.2027 wieder in Europa.",btn_date:"Date anfragen",new:"NEU",play:"Play",intl:"International",usa:"USA",c_k:"Köln",c_m:"München",c_b:"Berlin",c_h:"Hamburg",radio:"Radio-Session",also:"Außerdem gespielt für",bio:"DJ und Producer aus Berlin. Peak-Time-Energie aus Trance, Bounce, Hard Bounce und Hard House. Optional mit MC am Mic auf Deutsch, als Hybrid- oder Live-Set dazubuchbar. Releases auf Hive Society, Polyamor, Sachsentrance und Tipsy Dreamer.",btn_book:"Booking anfragen",btn_kit:"Presskit online ansehen",pdf:"Presskit als PDF:"},
+    es:{n1:"300.000+",n2:"13.000+",n3:"10.000+",avail_b:"Disponible en Sudamérica hasta el 10/02/2027",avail_t:" – base en Fortaleza, Brasil, solo traslado regional.",avail_s:"De vuelta en Europa desde el 11/02/2027.",live:"Live en Colonia",shows:"Próximas fechas",music:"Música",played:"Ha tocado en",booking:"Booking y press kit",nogigs:"Estamos cerrando nuevas fechas. Disponible en Sudamérica hasta el 10/02/2027 y de nuevo en Europa desde el 11/02/2027.",btn_date:"Solicitar fecha",new:"NUEVO",play:"Escuchar",intl:"Internacional",usa:"EE. UU.",c_k:"Colonia",c_m:"Múnich",c_b:"Berlín",c_h:"Hamburgo",radio:"Sesión de radio",also:"También ha tocado para",bio:"DJ y productor de Berlín. Energía de horario pico entre trance, bounce, hard bounce y hard house. Opcional: MC al micrófono en alemán, contratable como set híbrido o en vivo. Lanzamientos en Hive Society, Polyamor, Sachsentrance y Tipsy Dreamer.",btn_book:"Pedir booking",btn_kit:"Ver press kit online",pdf:"Press kit en PDF:"},
+    pt:{n1:"300.000+",n2:"13.000+",n3:"10.000+",avail_b:"Disponível na América do Sul até 10/02/2027",avail_t:" – base em Fortaleza, Brasil, só deslocamento regional.",avail_s:"De volta à Europa a partir de 11/02/2027.",live:"Ao vivo em Colônia",shows:"Próximas datas",music:"Música",played:"Já tocou em",booking:"Booking e press kit",nogigs:"Novas datas sendo confirmadas. Disponível na América do Sul até 10/02/2027 e de volta à Europa a partir de 11/02/2027.",btn_date:"Pedir data",new:"NOVO",play:"Ouvir",intl:"Internacional",usa:"EUA",c_k:"Colônia",c_m:"Munique",c_b:"Berlim",c_h:"Hamburgo",radio:"Sessão de rádio",also:"Também tocou para",bio:"DJ e produtor de Berlim. Energia de horário de pico com trance, bounce, hard bounce e hard house. Opcional: MC no microfone em alemão, contratável como set híbrido ou ao vivo. Lançamentos pela Hive Society, Polyamor, Sachsentrance e Tipsy Dreamer.",btn_book:"Pedir booking",btn_kit:"Ver press kit online",pdf:"Press kit em PDF:"},
+    fr:{n1:"300&#8239;000+",n2:"13&#8239;000+",n3:"10&#8239;000+",avail_b:"Disponible en Amérique du Sud jusqu’au 10/02/2027",avail_t:" – basé à Fortaleza, Brésil, uniquement des trajets régionaux.",avail_s:"De retour en Europe dès le 11/02/2027.",live:"Live à Cologne",shows:"Prochaines dates",music:"Musique",played:"A joué à",booking:"Booking &amp; dossier de presse",nogigs:"De nouvelles dates sont en cours de confirmation. Disponible en Amérique du Sud jusqu’au 10/02/2027, de retour en Europe dès le 11/02/2027.",btn_date:"Demander une date",new:"NOUVEAU",play:"Écouter",intl:"International",usa:"USA",c_k:"Cologne",c_m:"Munich",c_b:"Berlin",c_h:"Hambourg",radio:"Session radio",also:"A aussi joué pour",bio:"DJ et producteur basé à Berlin. L’énergie peak-time de la trance, du bounce, du hard bounce et de la hard house. En option : MC au micro en allemand, réservable en set hybride ou live. Sorties sur Hive Society, Polyamor, Sachsentrance et Tipsy Dreamer.",btn_book:"Demande de booking",btn_kit:"Voir le dossier de presse",pdf:"Dossier de presse en PDF :"},
+    it:{n1:"300.000+",n2:"13.000+",n3:"10.000+",avail_b:"Disponibile in Sud America fino al 10/02/2027",avail_t:" – base a Fortaleza, Brasile, solo spostamenti regionali.",avail_s:"Di nuovo in Europa dall’11/02/2027.",live:"Live a Colonia",shows:"Prossime date",music:"Musica",played:"Ha suonato a",booking:"Booking &amp; press kit",nogigs:"Nuove date in arrivo. Disponibile in Sud America fino al 10/02/2027, di nuovo in Europa dall’11/02/2027.",btn_date:"Richiedi una data",new:"NUOVO",play:"Ascolta",intl:"Internazionale",usa:"USA",c_k:"Colonia",c_m:"Monaco di Baviera",c_b:"Berlino",c_h:"Amburgo",radio:"Sessione radio",also:"Ha suonato anche per",bio:"DJ e producer di Berlino. Energia peak-time tra trance, bounce, hard bounce e hard house. Opzionale: MC al microfono in tedesco, prenotabile come set ibrido o live. Uscite su Hive Society, Polyamor, Sachsentrance e Tipsy Dreamer.",btn_book:"Richiesta di booking",btn_kit:"Vedi press kit online",pdf:"Press kit in PDF:"}
+  };
+  var els=[].slice.call(document.querySelectorAll('[data-t]'));
+  var EN={};els.forEach(function(e){EN[e.getAttribute('data-t')]=e.innerHTML;});
+  T.en=EN;
+  var btns=[].slice.call(document.querySelectorAll('.lang button'));
+  function setLang(l,save){
+    if(!T[l])l='en';
+    els.forEach(function(e){var v=T[l][e.getAttribute('data-t')];if(v!=null)e.innerHTML=v;});
+    document.documentElement.lang=l;
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-l')===l?'true':'false');});
+    var k=document.getElementById('kitlink');if(k)k.href='/presskit/'+(l==='en'?'':'?lang='+l);
+    if(save){try{localStorage.setItem('hb303lang',l);}catch(e){}}
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-l'),true);});});
+  var l='en';
+  try{var q=new URLSearchParams(location.search).get('lang');if(q&&T[q]){l=q;}else{var s=localStorage.getItem('hb303lang');if(s&&T[s])l=s;}}catch(e){}
+  setLang(l,false);
 })();
 </script>
 </body>
